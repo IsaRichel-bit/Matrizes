@@ -15,5 +15,4 @@ let menor = matriz[0][0];
       }
     }
   }
-  console.log("O maior elemento da matriz é: " + maior);
   console.log("O menor elemento da matriz é: " + menor);
